@@ -22,7 +22,7 @@ DESCRIPTION
   s.add_runtime_dependency('rainbow', '>= 2.2.2', '< 4.0')
   s.add_runtime_dependency('activesupport', '>= 7.0.4', '< 8.0')
   s.add_runtime_dependency('digest', '>= 3.1.0', '< 4.0')
-  s.add_runtime_dependency('json', '>= 2.6.2', '< 3.0')
+  s.add_runtime_dependency('json', '>= 2.6.2', '< 3.3.1')
   s.add_runtime_dependency('optparse', '>= 0.2.0', '< 1.0')
   s.add_runtime_dependency('pg', '>= 1.4.5', '< 2.0')
   s.add_runtime_dependency('pg_query', '>= 4.0', '< 7.0')
